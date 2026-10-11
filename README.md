@@ -2,7 +2,7 @@
 
 Code and data for the anonymous ARR submission. Every table and figure in the paper can be recomputed from the released files without a GPU. What this reproduces is the path from scored model outputs to the paper's statistics; re-running the generation itself needs the pipeline scripts and a GPU. For the budget sweep and GSM-Plus, the raw generations are included, so extraction can also be checked end to end.
 
-## Reproduce the tables (no GPU)
+## Reproduce the tables
 
     python analysis/recompute_stats.py      # GSM8K Table 2 / App. A, SVAMP Table 3 / App. C, GSM-Symbolic, 32B scale check, pooled shares, conditional rates
     python analysis/recompute_legacy.py     # legacy full-sample and marker-only comparison (App. B), Table 1 512-token rows
@@ -37,4 +37,4 @@ The raw main-run generation files (`data/clean_regen/`, `data/svamp_regen/`, `da
 
 ## Environment
 
-Python 3.10+. The recompute and statistics scripts use only the standard library; `fig_proxy_failure.py` and `fig_budget_sweep.py` need matplotlib (and `fig_proxy_failure.py` numpy). Generation used vLLM (0.31.0 for GSM-Plus) with `datasets` for GSM-Plus.
+Python 3.10+. The recompute and statistics scripts use only the standard library; `fig_proxy_failure.py` and `fig_budget_sweep.py` need matplotlib (and `fig_proxy_failure.py` numpy). Generation used vLLM (0.22.1 for GSM-Plus) with `datasets` for GSM-Plus.
