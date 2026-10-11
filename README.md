@@ -9,6 +9,7 @@ Code and data for the anonymous ARR submission. Every table and figure in the pa
     python analysis/gsmplus_stats.py        # GSM-Plus Table 4 (512 tokens) and App. E (200 tokens)
     python analysis/fig_proxy_failure.py    # Figure 1
     python analysis/fig_budget_sweep.py     # Figure 2 (budget sweep, from data/budget_regen)
+    python analysis/sw_analysis.py          # App. I: Stable-Wrong problem features and first-error relation
 
 `recompute_stats.py` and `recompute_legacy.py` read `data/scored_export.csv`, one row per (dataset, model, perturbation, pair) with the extracted answer, gold, marker flag, scorable flag and finish_reason for both sides. `gsmplus_stats.py` reads the raw GSM-Plus generations in `data/gsmplus/`.
 
@@ -29,6 +30,8 @@ Code and data for the anonymous ARR submission. Every table and figure in the pa
 - `data/validity_audit_sample_judged.csv`: the 100-pair-per-perturbation manual validity audit.
 - `data/fallback_audit_sample_judged.csv`, `data/fallback_audit_marker_text_judged.csv`: manual audits of the explicit-answer fallback (120 + 83 outputs).
 - `data/gsmplus_distractor_sample.jsonl`, `data/gsmplus_distractor_check.json`: the 40-pair manual check of GSM-Plus distractor variants.
+- `data/sw_error_labels.csv`: manual first-error labels with one-line justifications for all 241 eligible Stable-Wrong pairs of the 512-token sweep (App. I).
+- `data/gsm8k_test.jsonl`: the GSM8K test set (OpenAI, MIT license), used for the gold-solution step counts in App. I.
 
 The raw main-run generation files (`data/clean_regen/`, `data/svamp_regen/`, `data/model_size_scan/`) are not included because of size; `scored_export.csv` is their complete scored export and is sufficient for every number in the paper. They are available on request.
 

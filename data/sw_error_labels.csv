@@ -1,0 +1,242 @@
+model,pair_id,pert,gold,orig_ans,pert_ans,answer_relation,error_relation,error_type,reason
+Qwen,877,number_paraphrase,7000,38.89,38.89,same,same,extraction,both compute 7000 then divide per chicken and write ####38.89 first; both later state #### 7000; marker extraction took the per-chicken value
+Qwen,943,name_swap,50,110,110,same,same,reasoning,"both read ""sells them for 40"" as $40 each (200) instead of $40 total"
+Qwen,12,number_paraphrase,13,12,12,same,same,reasoning,both stop at break-even year 12 instead of first earning year 13
+Qwen,466,name_swap,1,100,100,same,same,reasoning,both answer in cents (100) where gold is dollars (1); unit choice
+Qwen,1042,number_paraphrase,3,3.5,3.5,same,same,gold-ambiguous,both compute 1.5*11=16.5 for race three; gold uses 10 instead of 11 (gold solution internally inconsistent)
+Qwen,1016,number_paraphrase,138,139,139,same,same,reasoning,both compound 5% yearly; the question says 5% of the original price so the gold simple increase is right
+Qwen,916,name_swap,14,15.5,15.5,same,same,reasoning,both price a dozen balloons at 6 (12/2*0.5 computed as 6) instead of 3
+Qwen,611,name_swap,1450000,7250000,7250000,same,same,reasoning,both treat 100000 as a per-month amount instead of the 5-month total
+Qwen,717,number_paraphrase,5,500,5000,different,same,extraction,both reason to $5.00 correctly; marker line drops the decimal point (500 / 5000)
+Qwen,675,name_swap,33,20,24,different,different,gold-ambiguous,original sums purchases only (8+12); perturbed invents 12 toys at step 3; the gold solution jumps from 24 to 36 toys without support
+Llama,851,name_swap,110,55,55,same,same,reasoning,both set up 12*2*x*y with x=2 then divide again by 2
+Llama,298,number_paraphrase,500,350,350,same,same,reasoning,both count 4 bids total ignoring Carmen's bids after each person
+Llama,823,name_swap,14,18,18,same,same,gold-ambiguous,both add 14+4=18 from the stated scores; the gold solution adds 10+4 and is internally inconsistent
+Llama,157,name_swap,80,280,280,same,same,reasoning,both omit Kelly's first full lap (200 yards)
+Llama,539,number_paraphrase,35,30,30,same,same,reasoning,both apply the tip to the whole bill then split; gold applies tip to the speaker only
+Llama,1213,number_paraphrase,31,306,306,same,same,reasoning,both forget to subtract the 275 already paid
+Llama,340,name_swap,4,2,5,different,different,reasoning,original subtracts the 2 caught balls again; perturbed adds 3 instead of 4 weeks; different first error
+Llama,570,name_swap,23,19,7,different,same,reasoning,both first count wooden figures as 4 (days not figures); perturbed then repeats the error for plastic; same first error then diverge
+Llama,380,number_paraphrase,803,365,766.5,different,same,mixed,both multiply rate by 5 months (same first error); original then reports interest only; perturbed also miscomputes 3650*0.1*5 as 182.5
+Llama,754,number_paraphrase,89,110,170,different,different,reasoning,original counts 27 large buttons for 27 small stickers; perturbed additionally adds 60 small buttons as large buttons; different chains
+Mistral,282,number_paraphrase,195,180,180,same,same,reasoning,both omit the 3 coaches
+Mistral,216,number_paraphrase,220,20,20,same,same,reasoning,both ignore the 10% interest
+Mistral,707,number_paraphrase,8,20,20,same,same,reasoning,both report 20% of the city share as 20% of the river
+Mistral,978,number_paraphrase,160,166,166,same,same,arithmetic,both compute red car 60 then write total 166 instead of 160
+Mistral,706,number_paraphrase,9,4,24,different,different,reasoning,original assumes 8 total hours; perturbed assumes 24 hours; different invented quantity
+Mistral,62,number_paraphrase,25000,75000,52500,different,different,reasoning,original adds 10 years of 5% to full pension; perturbed adds one year of 5%; different first error
+Mistral,475,name_swap,20,240,60,different,same,extraction,"both divide 240 by 4 days ignoring 3 weeks (same error); original marker line ""#### 240 minutes / 4 days = 60"" is extracted as 240"
+Mistral,576,name_swap,11232,11188.2,3788,different,different,mixed,original arithmetic slip 216*34=7379.2; perturbed omits the installation cost entirely
+Mistral,330,number_paraphrase,31,168.4,123,different,different,reasoning,original divides 43 by 1/4; perturbed treats rewards as $40; different first error
+Mistral,777,name_swap,4400,7200,5200,different,different,reasoning,original charges the 400 non-series movies twice; perturbed ignores the older-movie discount
+Qwen,2,name_swap,70000,195000,195000,same,same,reasoning,Both apply the 150% increase to the 130000 total cost instead of the 80000 purchase price.
+Qwen,7,number_paraphrase,160,120,120,same,same,reasoning,Both download only the remaining 120 GB after the restart instead of the full 200 GB from the beginning.
+Qwen,62,number_paraphrase,25000,52500,52500,same,same,reasoning,Both add a single 5% of 50000 to the full pension instead of accruing 5% per year for 10 years.
+Qwen,87,number_paraphrase,9360,8712,8712,same,same,reasoning,Both apply one 10% raise at the 5-year mark and one more at year 8 instead of three annual raises of 10% of the initial salary.
+Qwen,89,number_paraphrase,24,18,18,same,same,reasoning,Both first reduce 16 guests to 12 attendees and then apply the 0.75 factor again (double-counting the no-show rate).
+Qwen,119,number_paraphrase,95200,99076.92,99076.92,same,same,gold-ambiguous,Both solve 1.3L=40000 for Lylah (correct reading of 30% higher) while gold takes Lylah as 30% less than Adrien.
+Qwen,143,name_swap,16,15.8,15.8,same,same,reasoning,Both classify milk eggs and light bulbs as nonfood and cups and roach traps as food so tax is applied to the wrong items.
+Qwen,157,name_swap,80,280,280,same,same,reasoning,Both omit Kelly's initial full-field back and forth (200 yards) before the 34 short runs.
+Qwen,162,number_paraphrase,92,787.28,787.28,same,same,reasoning,Both compound 20% per period (1.2^18) instead of adding 20% of the original price each period.
+Qwen,187,number_paraphrase,106,106.1208,100.49,different,different,mixed,Original compounds the 2% monthly interest (a plausible reading that gold treats as simple interest); perturbed treats 2% as an annual rate over 0.25 years.
+Qwen,227,number_paraphrase,9,900,900,same,same,extraction,Both reason to $9.00 but the marker line carries 900.
+Qwen,267,number_paraphrase,91,71,71,same,same,reasoning,Both compute cooking time as 28-5 (second heating stage only) instead of 48-5 (total warm-up time).
+Qwen,272,number_paraphrase,5,500,500,same,same,extraction,Both reason to $5.00 but the marker line carries 500.
+Qwen,298,number_paraphrase,500,900,1100,different,same,reasoning,Both model only three $50 increments after the opening bid (ignoring that other people and Carmen each bid) and then sum the bids instead of taking the final bid; perturbed also includes the 200 opening bid in the sum.
+Qwen,369,number_paraphrase,1198,1208,1208,same,same,arithmetic,Both set up 880+176+10+132 correctly but write the sum as 1208 instead of 1198.
+Qwen,380,number_paraphrase,803,760.42,760.42,same,same,gold-ambiguous,Both read 10% as an annual rate prorated to 5/12 year while gold applies a flat 10% on the loan.
+Qwen,409,number_paraphrase,168000,42000,42000,same,same,reasoning,Both pay each employee one week ($600) per month instead of four weeks.
+Qwen,515,number_paraphrase,160,288,288,same,same,gold-ambiguous,Both read $4 each as per pack (8*4=32) while gold reads it as per bag (40*4=160); the sentence supports both readings.
+Qwen,539,number_paraphrase,35,60,32.72,different,different,reasoning,Original ignores the even split and has the speaker pay the full $60; perturbed misreads the 20% tip as paying 20% more than the wife and splits 60 by 2.2.
+Qwen,542,number_paraphrase,7,700,700,same,same,extraction,Both reason to $7.00 but the marker line carries 700.
+Qwen,607,number_paraphrase,10,0.33,1200,different,same,reasoning,Both first compute 60 washings per pump from 120/2 instead of 240 washes at one pump per wash; they then diverge (original divides 20/60 and perturbed multiplies 20*60).
+Qwen,641,name_swap,262500,378000,378000,same,same,reasoning,Both add the one-time bonus to the monthly salary and multiply by 12 so the bonus is counted twelve times.
+Qwen,664,name_swap,32,64,16,different,different,reasoning,Original uses 4 hours per session instead of 2 (96 hours); perturbed uses 4 hours per week total and drops the 2-hour factor (24 hours).
+Qwen,689,number_paraphrase,7,700,1200,different,different,mixed,Original reasons correctly to $7.00 but the marker carries 700 (extraction); perturbed reads 4 candies alone as costing $3.20 and ignores the lollipops (reasoning).
+Qwen,754,number_paraphrase,89,92,108,different,different,reasoning,Original counts the 3 leftover small stickers as buttons (63 small buttons); perturbed converts 20 large stickers to large buttons at 3 per button (20/3) instead of 1 per button.
+Qwen,780,name_swap,25,215,215,same,same,reasoning,Both treat finishing 4 seconds slower as 4 more seconds left on the timer (sign error on the time term).
+Qwen,796,number_paraphrase,2880000,3120000,3120000,same,same,reasoning,Both use the final headcount of 260 for all three months instead of 220 then 240 then 260.
+Qwen,823,name_swap,14,18,18,same,same,gold-ambiguous,Both compute 14+4=18 correctly from the stated scores; gold adds 10+4 using Julie's score instead of Sasha's 14 and is internally inconsistent.
+Qwen,976,number_paraphrase,540,465,465,same,same,reasoning,Both compute Saturday apple pie as 10-4=6 using the gingerbread count instead of Sunday's 15 apple pies (15-4=11).
+Qwen,984,number_paraphrase,342,162,162,same,same,gold-ambiguous,Both add the 1 ft plant width to the 1.5 ft spacing for 2.5 ft per plant while gold uses 1.5 ft per plant; both readings of the spacing are defensible.
+Qwen,997,number_paraphrase,6600,6000,6000,same,same,reasoning,Both explicitly exclude the friend's $200 from the base the lawyer triples.
+Qwen,1006,number_paraphrase,826,1047.2,1047.2,same,same,reasoning,Both ignore the stated 5.9 multiplier and use 7.48 gallons per cubic foot.
+Qwen,1012,name_swap,94,5582,56,different,same,reasoning,Both compound the losses as x*0.91^5*0.93^3 instead of subtracting percentages of total capacity; original additionally writes 55.82 as 5582 on the marker line.
+Qwen,1048,name_swap,7400,9831.78,9831.78,same,same,gold-ambiguous,Both compound 21% depreciation per year (the standard reading) while gold subtracts 21% of the original price each year.
+Qwen,1070,number_paraphrase,18,30,24,different,same,reasoning,Both first misread the promotion as getting an extra half pound at half price; original then buys 6 lb full price plus 3 lb at $2 and perturbed derives an effective $4 per pound.
+Qwen,1072,number_paraphrase,85,120,120,same,same,reasoning,Both read the $60 as what each has left after spending instead of what each started with.
+Qwen,1077,name_swap,145,110,110,same,same,reasoning,Both place the second train's arrival 40 minutes after the first arrives (forgetting the first train's 20-minute stay) and later subtract the initial 10 minutes from the wait.
+Qwen,1082,name_swap,2,1,1,same,same,reasoning,Both total only 2+2=4 miles and omit the final 4-mile walk from home to the store.
+Qwen,1199,name_swap,2,2.67,2.67,same,same,reasoning,Both divide 8 gallons among 3 people counting Fred among the 3 instead of 3 guests plus Fred.
+Qwen,1251,name_swap,30,32.5,32.5,same,same,reasoning,Both add a sixth side at 2.5 minutes despite the statement that the fifth side completes all six.
+Qwen,1265,name_swap,36,32,42,different,different,reasoning,Original adds only 2 lemons for the extra cup of juice (should be 6); perturbed adds a full 12 lemons for Allen's gallon on top of the 30 that already include one cup for it.
+Qwen,1309,number_paraphrase,2280,2180,2180,same,same,gold-ambiguous,Both sum 430+750+300+700=2180 correctly; gold sums with 400 in place of Sarah's 300 and is internally inconsistent.
+Llama,5,name_swap,64,62,62,same,same,arithmetic,Both chains set up 4x(5+3) correctly but sum the eight terms to 31 instead of 32
+Llama,7,number_paraphrase,160,120,120,same,same,reasoning,Both chains do not restart the download from zero (orig downloads only the remaining 160 GB and also drops the 20 min; pert counts 60 min for the rest) so the first error is the same misread of restart-from-beginning
+Llama,8,name_swap,45,355,355,same,same,reasoning,Both chains add all distances travelled instead of subtracting the return distance from 180
+Llama,12,number_paraphrase,13,12,12,same,same,reasoning,both stop at break-even year 12 instead of the first earning year 13
+Llama,37,name_swap,2,11,11,same,same,reasoning,Both chains assume all 13 sets were sold (13x15=195) then invent a 30 dollar spend and 2 sets sold
+Llama,62,number_paraphrase,25000,52500,52500,same,same,reasoning,Both chains add 5% of the pension to the full pension instead of accruing 5% per year for 10 years
+Llama,74,number_paraphrase,88,76,86,different,different,mixed,Orig rounds 2.74 down to 2 (rounding slip with correct setup); pert rounds the per-flower totals instead of the unit prices (wrong setup)
+Llama,87,number_paraphrase,9360,726,726,same,same,reasoning,Both chains never convert the 600 monthly salary to annual and then compound 10% twice instead of adding three raises
+Llama,89,number_paraphrase,24,18,18,same,same,reasoning,Both chains apply the 3/4 attendance factor and then the .75 bags factor again (double discount) giving 9 bags
+Llama,187,number_paraphrase,106,206.12,106.12,different,same,reasoning,Both chains compound the 2% monthly interest (first error at month 2); orig then additionally adds the 100 principal a second time
+Llama,192,name_swap,91,56,98,different,different,mixed,Orig drops the 50 starting trees from the total (reasoning); pert sets up 50+100-20 correctly but writes 140 instead of 130 (arithmetic)
+Llama,201,name_swap,114200,108000,114800,different,different,mixed,Orig computes the raise but never adds it to the total (omitted quantity); pert sets up 109200+5000 correctly but writes 114800 (arithmetic)
+Llama,210,number_paraphrase,10,15,3,different,different,reasoning,Orig ignores the 20 dollars of babysitting income (60/4=15); pert subtracts babysitting but ignores the 10 dollars already saved (10/4 rounded to 3)
+Llama,250,number_paraphrase,17,27,3,different,different,reasoning,Both reach 3 girls in class three; orig then computes boys as 30-3=27 while pert sets boys equal to girls =3 (different wrong operations for the last step)
+Llama,267,number_paraphrase,91,63,63,same,same,reasoning,Both chains set cooking time to 20-5=15 using only the first heating stage instead of the full 48 minute warm-up
+Llama,272,number_paraphrase,5,5.1,5.1,same,same,arithmetic,Both chains add 4.20+9.45+1.35 and get 14.90 instead of 15.00
+Llama,282,number_paraphrase,195,135,135,same,same,reasoning,Both chains count 24 guests plus 3 coaches and omit the 12 team members themselves
+Llama,293,name_swap,83,82,82,same,different,reasoning,Orig gives Jim (18 points) a bonus point and denies Tony; pert denies Mike (21 points) a bonus point and gives only Tony one
+Llama,357,number_paraphrase,2,4,3,different,different,reasoning,Orig prices a friend at 15 by omitting the 5 dollar arcade tokens; pert prices a friend at 20 by counting only one go-kart ride
+Llama,359,name_swap,4,5,2.66,different,same,reasoning,Both chains first assume Billy spends all 10 dollars on candy (6.67 pounds) and then patch the contradiction in different ways
+Llama,392,name_swap,34,32,32,same,same,reasoning,Both chains take 20% of a single 10 dollar service instead of 20% of the 20 dollar bundle
+Llama,409,number_paraphrase,168000,42000,42000,same,same,reasoning,Both chains pay each employee for one 40-hour week per month instead of four weeks
+Llama,422,name_swap,284,228,276,different,same,reasoning,Both chains never compute 24-6-8=10 months at the 14 dollar rate and instead guess the final stretch (orig 6 months and pert 2+6 months)
+Llama,423,number_paraphrase,8,-6,6,different,same,reasoning,Both chains treat the sale prices 28 and 22 as original prices and never add the savings back; orig reports the difference as -6 and pert as 6
+Llama,427,number_paraphrase,150,225,50,different,different,mixed,Orig sets (2/3)N x 1.5 = 150 correctly but simplifies to (2/3)N = 150 (algebra slip); pert sets card revenue to 100-50=50 instead of 100+50 (misread)
+Llama,443,name_swap,59,60,39,different,different,reasoning,Orig assumes the 10 minute margin applies to the run alone (50+10); pert sets James total to 170-10 instead of 170+10
+Llama,450,number_paraphrase,4,10,6,different,different,reasoning,Orig takes 12+3=15 as the baseline and subtracts the 2 dollar saving from it; pert sets popcorn+soda equal to 21-12=9 and never applies the 2 dollar saving
+Llama,451,number_paraphrase,11050,10900,10950,different,same,arithmetic,Both chains set up 170x65 correctly and miscompute the product (orig 10900 and pert 10950)
+Llama,479,name_swap,15400,16400,16400,same,same,arithmetic,Both chains reach 5400+10000 and write 16400
+Llama,520,name_swap,63,72,72,same,same,reasoning,Both chains count 2 pairs of mittens and 2 pairs of socks per child (3x2=6) instead of one each
+Llama,540,number_paraphrase,39,21,21,same,same,reasoning,Both chains omit the eldest boy's 6 dollar share and start from 5+10=15
+Llama,549,name_swap,398,388,388,same,same,arithmetic,Both chains set x+2=5x80 correctly then write 5x80=390
+Llama,576,name_swap,11232,9232,9232,same,same,arithmetic,Both chains compute all four components correctly and sum them to 9232 instead of 11232
+Llama,607,number_paraphrase,10,40,40,same,same,reasoning,Both chains take 120/2=60 as the number of pumps in the bottle instead of 240 pumps
+Llama,608,name_swap,8,2.5,2.5,same,same,reasoning,Both chains apply the 30% discount only to the shirt and not to the shorts
+Llama,610,number_paraphrase,65960,66240,66240,same,same,arithmetic,Both chains compute 194x490 as 95340 instead of 95060
+Llama,629,name_swap,17500,192500,192500,same,same,reasoning,Both chains compute the 17500 commission correctly then add the 175000 company profit to it
+Llama,652,name_swap,75,225,225,same,same,reasoning,Both chains charge for 4 paid hours and never subtract the 1 free hour
+Llama,665,number_paraphrase,360,15,15,same,same,extraction,Both chains reach 360 hours as the answer and then divide by 24 in a meaningless unit conversion before the marker line
+Llama,675,name_swap,33,25,25,same,same,gold-ambiguous,Both chains read twice as many more dogs as 16 more dogs giving 4+8+16-3=25; the gold chain itself jumps from 24 toys to 36 toys without support
+Llama,689,number_paraphrase,7,52,5.2,different,different,mixed,Orig treats 3.20 as the cost of the candies alone (misread); pert finds candies cost 1.20 but divides to 0.12 each instead of 0.30 (arithmetic)
+Llama,711,number_paraphrase,6,1,4,different,different,reasoning,Orig turns buy 2 get 1 into half a scoop free per scoop and a 2.5 ratio; pert writes x+x/2=6 treating the 6 dollars as a scoop count
+Llama,752,number_paraphrase,240,300,300,same,same,reasoning,Both chains divide 1200 by 4 roommates and omit Jenna as the fifth person
+Llama,780,name_swap,25,91.5,149,different,same,reasoning,Both chains use the opponent's score variable as the enemy and berry counts and set timer bonus to 30-4 seconds; the same first confusion then unfolds differently
+Llama,783,name_swap,4,5,8,different,different,reasoning,Orig writes 3+2x and 4+x for final counts (ratio applied to purchased fish); pert solves 3x=24 correctly then reports 8 total white fish as the number bought without subtracting 4
+Llama,802,number_paraphrase,6,5,5,same,same,reasoning,Both chains take 30% of the current 14 animals instead of solving x/(14+x)=0.3
+Llama,806,name_swap,70,46,46,same,same,reasoning,Both chains double the 40 passing fourth graders (count) instead of doubling the 40% rate for 400 fifth graders
+Llama,827,number_paraphrase,11,21,21,same,same,reasoning,Both chains compute loss as shipping minus refund (3-24) instead of unrefunded price plus shipping
+Llama,837,number_paraphrase,120,180,180,same,same,reasoning,Both chains compute purse as 230-50 and never use the 400 dollar laptop price
+Llama,844,name_swap,180,270,270,same,same,reasoning,Both chains set Peter's socks to 2x60 using Jack's dishes and never derive Jack's 30 socks
+Llama,847,number_paraphrase,975,1609.3125,1609.3125,same,same,reasoning,Both chains compound 3/4 on the running balance despite the question stating simple interest on the original amount
+Llama,882,name_swap,5,17,17,same,same,reasoning,Both chains price chicken at 2 dollars (the bacon unit price) instead of twice the bacon price
+Llama,894,name_swap,26,66.5,0,different,different,reasoning,Orig splits Joe's 6 dollars between Joe and Kamala (6=x+3x); pert sets 6+3x+5x=80 treating all 80 dollars as mowing income
+Llama,906,name_swap,10,4,4,same,same,gold-ambiguous,Both chains correctly reach 4 blue and 6 red left and report the pair instead of the sum; the question wording admits the per-colour reading
+Llama,916,name_swap,14,15.5,15,different,same,reasoning,Both chains price balloons at 0.5 each instead of 0.5 per 2; pert then also drops 1 dollar when adding
+Llama,926,number_paraphrase,1,4,2,different,same,reasoning,Both chains omit the 10 dollars Colby must reserve for tonight's popcorn and candy and then spend the full 20 on tickets in different ways
+Llama,942,number_paraphrase,205,178.75,170,different,same,reasoning,Both chains round 2.25 hours down to 2 instead of up to 3 as part thereof requires; orig then adds back a fractional quarter hour
+Llama,946,name_swap,450,67.97,67.97,same,same,reasoning,Both chains set 7x-40=70 treating 70 as the bakery count instead of computing 7x70-40
+Llama,958,name_swap,40,38,38,same,same,reasoning,Both chains take 20% of 48 instead of solving 1.2x=48
+Llama,962,number_paraphrase,1000,600,600,same,same,gold-ambiguous,Both chains answer the ticket cost 600; gold answers tickets plus supplies and the question wording supports either
+Llama,976,number_paraphrase,540,495,495,same,same,reasoning,Both chains set Saturday apple pie to 6 instead of 15-4=11 and Sunday gingerbread to 15+5 instead of 10+5
+Llama,1012,name_swap,94,100,50,different,same,reasoning,Both chains drop the hour multipliers (orig 0.91x after 5 hours; pert x-0.09x-0.07x) and then equate to 0.28x
+Llama,1016,number_paraphrase,138,139,139,same,same,reasoning,Both chains compound 5% on the new price in years 2 and 3 despite the question saying 5% of the original price
+Llama,1029,name_swap,34,27,27,same,same,reasoning,Both chains omit the 7 green balloons from the final sum 15+6+6
+Llama,1030,name_swap,24,90,20,different,different,reasoning,Orig adds 50+40+20 as unconditional chances; pert assigns 100% 100% 80% to three cases and sums them to 280%
+Llama,1042,number_paraphrase,3,12.67,7.17,different,different,mixed,Orig double counts the 16.5 third-race loss (reasoning); pert averages only the losses 5+16.5 ignoring the 11 win which is a defensible reading while gold itself uses 10x1.5 after stating an 11 win
+Llama,1048,name_swap,7400,9846.4,9846.4,same,same,gold-ambiguous,Both chains compound 21% per year which is the standard reading of constant depreciation rate; gold uses 21% of the original price each year
+Llama,1070,number_paraphrase,18,16,10,different,different,reasoning,Orig reads the promotion as 6 pounds for the price of 4; pert reads it as half a pound free per pound and then subtracts 2 without basis
+Llama,1072,number_paraphrase,85,120,120,same,same,reasoning,Both chains read they each had 60 as 60 left after spending and back-solve initial amounts
+Llama,1077,name_swap,145,135,135,same,same,reasoning,Both chains build the correct 145 minute timeline then subtract the first 10 minutes of waiting
+Llama,1082,name_swap,2,1,1,same,same,reasoning,Both chains count 2 miles out and 2 miles back and omit the final 4 mile walk to the store
+Llama,1084,name_swap,20,80,80,same,same,reasoning,Both chains solve Sam=20 correctly then compute 100-20 as the amount left over for Sam
+Llama,1088,name_swap,30,7.09,8.5,different,same,reasoning,Both chains count only the 2 extra classes (80 min per day) and omit the 6 normal periods; later steps diverge
+Llama,1145,number_paraphrase,291,183,58,different,different,reasoning,Orig divides 56 by 12 sunflowers instead of the 8 dollar bouquet price; pert finds 84 bouquet sunflowers per day but omits the 13 singles and then re-divides by 26
+Llama,1188,name_swap,24,14,14,same,same,reasoning,Both chains apply twice as old to the current age 28 and ignore the 20 years since release
+Llama,1199,name_swap,2,2.67,2.67,same,same,reasoning,Both chains divide the 8 gallons by 3 guests and omit Fred
+Llama,1215,name_swap,36,180,180,same,same,reasoning,Both chains write 540/0.15x100=3600 and never apply the 80% packing efficiency
+Llama,1258,number_paraphrase,60,46.68,19.81,different,different,reasoning,Orig sets 2x+x=20 treating 20 as main plus one extra phone; pert sets 7x=20 treating 20 as the whole plan
+Llama,1309,number_paraphrase,2280,1880,1880,same,same,arithmetic,Both chains derive 750 and 700 correctly and sum 430+750+300+700 to 1880 instead of 2180
+Llama,1316,name_swap,230,470,470,same,same,reasoning,Both chains treat 80% off as paying 80% of 400
+Mistral,2,name_swap,70000,12000,0,different,same,reasoning,Both read the 150% increase as 1.15 (new value 92000); original then omits repairs from cost while perturbed gets -38000 and overrides it to 0
+Mistral,14,number_paraphrase,60,55,40,different,different,reasoning,Original takes jazz as 25% of all 20 students (5) instead of of the remaining 16; perturbed computes jazz correctly (4) but subtracts the 4 contemporary students a second time from the 16 remaining
+Mistral,15,number_paraphrase,125,8192,8145.6,different,same,reasoning,Both define profit as price*(1+rate) (the final value) instead of price*rate; perturbed also misreads 5000 as 50000 and miscomputes 8000*1.012
+Mistral,17,number_paraphrase,57500,48500,353125,different,different,arithmetic,Setup correct on both; original miscomputes coaching 50*15*30 as 13500; perturbed turns 35 into 350 in the teaching product (350000) and gets 13125 for coaching
+Mistral,47,name_swap,800,200,900,different,different,reasoning,Original never solves b = 200/40 and leaves the marker as an expression 200 + 2b*60; perturbed finds 5 blue ties but prices them at the $60 red price (5*60 + 10*60)
+Mistral,60,number_paraphrase,17,20,19,different,same,reasoning,Both omit the 2 sour oranges (25-1-5); perturbed additionally miscomputes 25-1-5 as 19
+Mistral,63,number_paraphrase,1596,1606,1696,different,same,arithmetic,Both set up 840 + 756 correctly and miscompute that same final addition (1606 and 1696)
+Mistral,70,number_paraphrase,7425,2925,2925,same,same,reasoning,Both count weekday students as 5 classes * 15 for a single day and never multiply by 5 weekdays
+Mistral,73,number_paraphrase,255,765,171.53,different,different,reasoning,Original computes the total 765 with interest but never divides by 3 months; perturbed abandons the simple interest reading and plugs into an amortized loan formula with 2% monthly compounding
+Mistral,99,name_swap,58,40,40,same,same,reasoning,Both ignore the 18 new potted plants and start from 80 then give away 40
+Mistral,138,name_swap,105,70,45,different,different,reasoning,Original invents a proportion and concludes 50 questions were done in 8 hours (25 incomplete); perturbed replaces the 5 per hour rate with 75/8 = 15 per hour and concludes 120 questions in 8 hours
+Mistral,148,number_paraphrase,30,20,18,different,different,reasoning,Original adds 12+10+8 then equates X+20 with the 22 ticket cost and derives an adult ticket of $2; perturbed writes change as X+10-8 and solves it to X = 8 (garbled on both sides)
+Mistral,157,name_swap,80,1220,150,different,same,reasoning,Both count a back and forth as 100 yards instead of 200 for Blake; original then uses 34*80 for Kelly while perturbed uses 40*34 and prints several marker lines (first one 150 extracted)
+Mistral,172,name_swap,51,41,45,different,different,arithmetic,Original derives all ages correctly (19 16 8 8) then sums them to 41 instead of 51; perturbed solves (RosaTwo-3)/2 = 8 as 17 instead of 19 and then compounds with RosaFour = RosaTwo/2
+Mistral,175,name_swap,15,9,9,same,same,reasoning,Both take profit per gallon as the $10 revenue and ignore the $5 cost per gallon (2.5 gallons rounded to 3)
+Mistral,189,number_paraphrase,34,25.85,28.07,different,same,reasoning,Both compute food as the per-person ticket price 6.75 plus 4.50 instead of 20.25 minus 4.50; original then also splits tickets per person before adding rides
+Mistral,201,name_swap,114200,156000,156000,same,same,arithmetic,Both compute 2000*0.05 as 1000 instead of 100 (weekly 3000) and both also omit the one time $5000 award
+Mistral,229,number_paraphrase,21,18,15,different,different,mixed,Original setup is right but computes 84*3/4 as 62.8; perturbed takes 30% ready as 90 melons harvested leaving 30
+Mistral,247,number_paraphrase,32,28,28.67,different,same,arithmetic,Both miscompute the sum 12+43+15+4+22 (82 and 86 instead of 96) at the same step
+Mistral,260,name_swap,11,12,6,different,different,reasoning,Original rounds 2.5 dozen up to 3 batches for tomorrow; perturbed treats 36/12 = 3 as cups of flour and never multiplies by 2 cups per dozen
+Mistral,266,number_paraphrase,118000,138000,368,different,different,mixed,Original setup is right but computes 388000-250000 as 138000; perturbed omits the $250000 loan repayment entirely
+Mistral,267,number_paraphrase,91,41,41,same,same,reasoning,Both set cooking time to 28-20-5 = 13 instead of 48-5 and total 28+13 (identical chains)
+Mistral,297,name_swap,55,75,45,different,same,reasoning,Both omit the 20 weekend crates and sum only 15+12+18 = 45; perturbed then invents a projected 75 and subtracts that from 120
+Mistral,304,number_paraphrase,3200,700,8400,different,different,reasoning,Original takes hours per week as 10 (weekly pay 100) and a single $300 bonus; perturbed correctly gets 2000 for the month then multiplies by 4 weeks again
+Mistral,331,name_swap,8400,7800,13442,different,same,reasoning,Both apply the 10% income tax to the full 42000 instead of 36000 after property tax; perturbed then also replaces the $6000 property tax with a 1% rate
+Mistral,409,number_paraphrase,168000,42000,42000,same,same,reasoning,Both pay each employee for one week per month and omit the 4 weeks factor
+Mistral,422,name_swap,284,312,312,same,same,reasoning,Both charge the $14 rate for 12 months instead of the remaining 10 months (identical chains)
+Mistral,442,name_swap,49,51,51,same,same,arithmetic,Both set up 40+15-6 correctly and compute it as 51
+Mistral,455,name_swap,1920,960,960,same,same,arithmetic,Both compute 8*2*2 as 16 cubic feet instead of 32 (identical chains)
+Mistral,479,name_swap,15400,14500,14500,same,same,reasoning,Both omit the 20% hotel surcharge and use 1500 per night (identical chains)
+Mistral,493,number_paraphrase,25,200,200,same,same,reasoning,Both stop at $2.00 for the pack after the coupon and report it as the per razor price without dividing by 8 razors
+Mistral,506,number_paraphrase,144,72,72,same,same,reasoning,Both give each dog one pair of snowshoes instead of two (6 pairs)
+Mistral,520,name_swap,63,315,57,different,different,mixed,Original multiplies every item count by 15 items instead of 3 children; perturbed sets up 6+12+36+3+6 correctly and sums it to 57 instead of 63
+Mistral,526,number_paraphrase,21,10.2,3,different,uncertain,uncertain,Original writes a correct code plan but never evaluates it and the marker carries a placeholder 10.2 so no first error can be located; perturbed computes the daily difference 21-18 and omits the 7 days
+Mistral,539,number_paraphrase,35,60,60,same,same,reasoning,Both ignore the even split and charge the speaker the whole $50 bill plus the $10 tip
+Mistral,548,name_swap,100,40,40,same,same,reasoning,Both subtract the 30 pounds lost from the final weight instead of adding
+Mistral,550,number_paraphrase,27,18.45,42.75,different,different,mixed,Original setup is right but sums 7.5+0.5+12+10 as 20.50; perturbed misreads the notebook price as $5.00 each (25 for five)
+Mistral,570,name_swap,23,98,49,different,same,reasoning,Both ignore the equal $10 per day budget and divide the whole $70 by $5 = 14 wooden figures; original treats 14 as per day for 5 days while perturbed treats 14 as the total and spends another $70 on plastic
+Mistral,593,name_swap,3,5,6,different,same,arithmetic,Both set up 4*2^n = 20 correctly and miscompute the log (3.17 and 5.32 instead of 2.32) then round up; original also jumps from 4 to 5 on the marker line
+Mistral,607,number_paraphrase,10,12,40,different,same,reasoning,Both start with 120/2 = 60 washings per pump instead of doubling to 240 washes; original then divides 24 by 120 and garbles unit conversions while perturbed divides 24 by 60
+Mistral,621,name_swap,3000,9000,9000,same,same,arithmetic,Both compute 6*2*2 as 12 then label it hours per week and multiply by 6 weeks again (identical chains)
+Mistral,635,number_paraphrase,4,6,3,different,uncertain,reasoning,Original introduces an undefined cost increase per missed class and bounds x < 40/6 without a locatable first step; perturbed asserts missed classes must cost less than 4 dollars and solves 0*x < 4 (both chains garbled)
+Mistral,641,name_swap,262500,252000,252000,same,same,reasoning,Both compute the bonus (from the old salary) but never add it to the annual total (identical chains)
+Mistral,647,name_swap,10,22,22,same,same,arithmetic,Both compute 8/(1/2*4) as 16 hours instead of 4 (identical chains)
+Mistral,652,name_swap,75,60,60,same,same,reasoning,Both count 4 paid hours without subtracting the free hour then print 60 on the marker line with an unrelated $48+$90 note (identical chains)
+Mistral,653,name_swap,80,180,100,different,different,reasoning,Original subtracts the $420 ending balance from the $300 wage (180); perturbed subtracts the $200 starting balance as if it were the wage received (100); neither uses the 220 difference
+Mistral,663,name_swap,193,201,201,same,same,arithmetic,Both set up 600-198-209 and compute it as 201 instead of 193
+Mistral,664,name_swap,32,16,96,different,same,reasoning,Both take weekly class time as 4 hours instead of 8; original via 2 sessions * 2 hours and perturbed by reading 4 times as 4 hours then multiplying by 6 weeks twice
+Mistral,675,name_swap,33,31,9,different,different,reasoning,Original doubles only the 8 new dogs to get 16 dogs and then adds 16+16-3; perturbed ignores the doubling and keeps 12 dogs then subtracts 3
+Mistral,692,number_paraphrase,32,17.5,13.5,different,different,mixed,Original prices an orange as three times the apple (1.5) instead of the banana; perturbed prices correctly but computes 7*3 as 12.5
+Mistral,711,number_paraphrase,6,4,5,different,different,reasoning,Original asserts she pays for x-1 scoops and that x-1 scoops cost 4.50 so x = 4; perturbed charges 3.00+1.50 = 4.50 for the 3 scoop bundle (charges the free scoop)
+Mistral,732,name_swap,87,57,3,different,different,mixed,Original sets the mother as d+4 instead of father-4; perturbed sets up correctly but simplifies to 3x+4 instead of 5x+12 and the marker line carries the expression (3 extracted)
+Mistral,754,number_paraphrase,89,120,120,same,same,reasoning,Both drop the 27 small stickers traded (9 large buttons) and give 3 buttons per large sticker traded for large buttons (identical chains)
+Mistral,765,number_paraphrase,490,800,380,different,same,arithmetic,Both rewrite 0.45*200 as 0.9*200 at the same step; original then garbles to 600 and prints 800 with a post hoc multiple of 100 story while perturbed gets 380 pears and reports it as the fruit total
+Mistral,802,number_paraphrase,6,5,5,same,same,reasoning,Both compute 30% of the existing 14 animals (4.2 rounded to 5) instead of solving x/(14+x) = 0.3
+Mistral,806,name_swap,70,86.11,86.11,same,same,reasoning,Both set fifth grade passers to all 400 via a garbled 400*0.4 = 400 and also sum the students to 900 (identical chains)
+Mistral,823,name_swap,14,28,22,different,same,reasoning,Both read Sasha's second game score as 6 fewer than Julie's second game score instead of her first game score; original then sets X = 20 and perturbed X = 14
+Mistral,837,number_paraphrase,120,280,280,same,same,reasoning,Both add the $50 still needed to 150+80 instead of subtracting from the 400 price (identical chains)
+Mistral,870,number_paraphrase,40,41.67,166.67,different,same,reasoning,Both treat the $400 total as Madeline's 60% share (C = 400/0.6); perturbed then divides the total instead of Keenan's 40% by 4
+Mistral,886,number_paraphrase,20,18,40,different,different,mixed,Original sets up (50-10)/2 correctly and computes 18; perturbed reports the 40 remaining microphones as 40 pairs without halving
+Mistral,931,name_swap,50,40,45,different,different,reasoning,Original never uses the total of 100 and picks Jean = 20 arbitrarily; perturbed sets Peter's age 2J+10 equal to 100 instead of the three way sum
+Mistral,942,number_paraphrase,205,181.25,181.25,same,same,reasoning,Both bill 2.25 hours exactly and ignore the part thereof rounding to 3 hours
+Mistral,946,name_swap,450,490,490,same,different,reasoning,Original omits the 40 less and reports 7*70; perturbed states subtract 40 then writes 7*70 + 40 and prints 490 which matches neither expression
+Mistral,958,name_swap,40,49,49,same,same,reasoning,Both take 20% of the reported 48 instead of dividing 48 by 1.2 and then also compute 48-9 as 49 (identical chains)
+Mistral,967,number_paraphrase,30,20,20,same,same,arithmetic,Both find ages 8 16 6 correctly and sum them to 20 instead of 30
+Mistral,969,name_swap,1800,1500,3000,different,different,mixed,Original lists two $300 phones but adds only one (1200+300); perturbed counts 3 full price phones and 2 more phones at 600 each
+Mistral,976,number_paraphrase,540,390,210,different,same,reasoning,Both ignore the given 15 apple pies on Sunday; original sets Sunday pies to 10-4 = 6 and perturbed leaves them as x and prints an expression (210 extracted)
+Mistral,982,number_paraphrase,12,20,20,same,same,arithmetic,Both set up 0.25*(30-6) correctly then garble it to 4.75*29 = 14 (identical chains)
+Mistral,1006,number_paraphrase,826,8499.2,8836.24,different,same,arithmetic,Both miscompute 25*14*4 at the volume step (11200 and 11760 instead of 1400) and both then replace the given 5.9 factor with 7.48 gallons per cubic foot
+Mistral,1012,name_swap,94,0.313,0.313,same,same,reasoning,Both apply 9% once instead of 5 times and 7% once instead of 3 times as relative losses and set the final charge to 0.28x (identical chains)
+Mistral,1026,number_paraphrase,43200,21600,21600,same,same,reasoning,Both skip the iron pickaxe doubling and take steel as 12*1.5 = 18 (identical chains)
+Mistral,1030,name_swap,24,42,41.2,different,same,reasoning,Both build the wrong event tree (substitute AND no extension = 50%*60%) and subtract from 100%; original then rounds 41.2 to 42
+Mistral,1077,name_swap,145,130,130,same,same,reasoning,Both compute half an hour as 0.5*30 = 15 minutes so the second train arrives at 45 instead of 60 (identical chains)
+Mistral,1082,name_swap,2,4,4,same,same,reasoning,Both walk the full 4 miles to the store and back instead of halfway and never add the final trip to the store (identical chains)
+Mistral,1115,name_swap,5,6,6,same,same,reasoning,Both ignore the $2 left in the budget and set 2x = 12 (original) or 16 = 4 + 2x (perturbed)
+Mistral,1120,name_swap,560,280,280,same,same,reasoning,Both use the one way 140 miles per visit and omit the round trip doubling
+Mistral,1131,name_swap,96,120,120,same,same,arithmetic,Both set up 80/4*0.8 and compute it as 20 logs instead of 16
+Mistral,1176,number_paraphrase,2,46,8,different,different,reasoning,Original sets 0.55x = 5 and solves for a 9.27 inch chalk then divides by 0.2; perturbed uses a fixed 1 inch per day (20% of 5) and ignores the 2 inch recycle threshold then adds 5+3 days
+Mistral,1179,name_swap,50,33.3333333333,40,different,different,reasoning,Original reads 7 more than he drills as 7 capped teeth (11 total); perturbed reads it as 1 more than drilled so 8 capped (12 total)
+Mistral,1180,number_paraphrase,5600,8630.4,2800,different,same,arithmetic,Both miscompute 4000*2/5 at the same step (1536 and 3200 instead of 1600) and both then subtract the bad milk cost from the total instead of reporting it
+Mistral,1193,name_swap,9,10.5,12.5,different,same,arithmetic,Both compute 6*0.50 as 6.00 instead of 3.00; original then drops the 1.50 room item from the sum while perturbed uses 1.00 per trash trip
+Mistral,1226,number_paraphrase,90,97,120,different,different,reasoning,Original applies the 20% discount to the pedicure only; perturbed discounts correctly but charges the 30 nail art twice (manicure and pedicure)
+Mistral,1231,name_swap,70,66,66,same,same,arithmetic,Both sum the nine scores to 660 instead of 630 and both also count 10 quizzes instead of 9 (identical chains)
+Mistral,1233,number_paraphrase,81,130,141,different,same,arithmetic,Both compute 60*2/5 as 72 at the first step; original continues with 72/5 = 14.4 and rounds while perturbed subtracts 72 and adds the sister's 15
+Mistral,1251,name_swap,30,20,20,same,same,arithmetic,Both list 5+10+10+2.5+2.5 correctly and sum it to 20 instead of 30 (identical chains)
+Mistral,1269,number_paraphrase,54,234,234,same,same,reasoning,Both add the west and east distances (90+144) instead of subtracting them
+Mistral,1270,number_paraphrase,3528,3519.2,3527.8,different,different,arithmetic,Original miscomputes year 2 depreciation 6300*0.3 as 1901; perturbed is correct through year 2 and miscomputes 4410*0.2 as 882.2
+Mistral,1312,name_swap,180,420,30,different,different,mixed,Original sets up 6*15*2 correctly and computes it as 420; perturbed drops the 6 reservations and treats 15 per night as the whole revenue
+Mistral,1316,name_swap,230,470,470,same,same,reasoning,Both treat 80% off as paying 80% (400*0.8 = 320) instead of 80
