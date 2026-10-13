@@ -82,4 +82,4 @@ The generation scripts start vLLM and stop its worker processes at the end by ki
 
 ## Environment
 
-Python 3.10+. The recompute and statistics scripts use only the standard library; `fig_proxy_failure.py` and `fig_budget_sweep.py` need matplotlib (and `fig_proxy_failure.py` numpy). Generation used vLLM (0.22.1 for GSM-Plus; 0.31.0 for Qwen3, the chat-template rerun, and the Harness checks) with `datasets` for GSM-Plus; the Harness checks used lm_eval 0.4.13. `pilot/score_harness.py` and `pilot/score_harness_pairs.py` also need `transformers` (tokenizer only).
+Python 3.10+. The recompute and statistics scripts use only the standard library; `fig_proxy_failure.py` and `fig_budget_sweep.py` need matplotlib (and `fig_proxy_failure.py` numpy). Generation used vLLM (0.31.0 for GSM-Plus, Qwen3, the chat-template rerun, and the Harness checks) with `datasets` for GSM-Plus; the Harness checks used lm_eval 0.4.13. `pilot/score_harness.py` and `pilot/score_harness_pairs.py` also need `transformers` (tokenizer only).
