@@ -1,0 +1,209 @@
+perturbation,pair_id,screen,edit,label,reason
+name_swap,130,replaced word is not a person's name,According -> Liam,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,268,replaced word is not a person's name,Gift -> Kate,N,'Kate bags are $2 each' no longer refers to the gift bags
+name_swap,271,replaced word is not a person's name,Rex -> Olivia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,286,replaced word is not a person's name,Out -> Jack,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,295,replaced word is not a person's name,Cars -> David,N,'David have lined up' but 'the cars' later: link lost
+name_swap,391,replaced word is not a person's name,Santa -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,409,replaced word is not a person's name,Scottish -> Mia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,433,replaced word is not a person's name,Bottles -> Henry,N,author's sample label: unit lost
+name_swap,463,replaced word is not a person's name,Tuesdays -> Noah,N,'On Noah and Thursdays': the set of days is unclear
+name_swap,499,replaced word is not a person's name,Spanish -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,514,replaced word is not a person's name,Museum -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,517,replaced word is not a person's name,Red -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,529,replaced word is not a person's name,Chinese -> Alice,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,574,replaced word is not a person's name,Ducks -> Frank,N,'Frank need to eat 3.5 pounds' no longer refers to the ducks
+name_swap,592,replaced word is not a person's name,Soda -> Liam,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,595,replaced word is not a person's name,Pokemon -> Liam,U,"'20 Liam cards' may still be the same pokemon cards, but the reference is unclear (author's decision)"
+name_swap,661,replaced word is not a person's name,Over -> David,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,676,replaced word is not a person's name,New -> Frank,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,700,replaced word is not a person's name,Another -> Peter,U,"'Peter one-third go inside the cave': 'another' is lost, so one-third of what is unclear"
+name_swap,706,replaced word is not a person's name,Pizzas -> Carol,N,'Carol are only sold sliced' and 'How many Carol': link to pizzas lost
+name_swap,772,replaced word is not a person's name,Termites -> Carol,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,910,replaced word is not a person's name,Dad -> Carol,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,928,replaced word is not a person's name,Lots -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,940,replaced word is not a person's name,Chile -> Alice,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,970,replaced word is not a person's name,Any -> Peter,U,'Peter added liquid also weakens the coffee': the rule for cream can be read both ways
+name_swap,973,replaced word is not a person's name,People -> Olivia,N,'Olivia can trade 2 old records': the rate no longer applies to people
+name_swap,976,replaced word is not a person's name,Junior -> Alice,N,'number of Alice programmers': link to junior programmers lost
+name_swap,997,replaced word is not a person's name,Scotland -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1033,replaced word is not a person's name,Box -> Emma,N,'Juice Emma C' is defined but the question asks about 'Juice box C': reference inconsistent
+name_swap,1048,replaced word is not a person's name,Medicine -> Carol,N,'Carol costs $100 per month': link to medicine lost
+name_swap,1093,replaced word is not a person's name,Tree -> Grace,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1168,replaced word is not a person's name,You -> Mia,N,'Mia can also buy a ride bracelet': the offer no longer applies to David
+name_swap,1177,replaced word is not a person's name,Netflix -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1219,replaced word is not a person's name,Find -> Bob,N,'Bob the combined total': question word destroyed
+name_swap,1231,replaced word is not a person's name,Buy -> David,N,author's sample label: instruction word destroyed
+name_swap,1252,replaced word is not a person's name,Europe -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1282,replaced word is not a person's name,Pokemon -> Olivia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1351,replaced word is not a person's name,You -> Frank,U,'Frank can buy a super ticket ... or you can buy': who the offer applies to is unclear
+name_swap,1369,replaced word is not a person's name,Yellow -> Frank,N,'Frank cards': the third color is lost
+name_swap,1378,replaced word is not a person's name,Hay -> Peter,N,'Peter is the main diet': the reference to hay is broken (author's decision)
+name_swap,1465,replaced word is not a person's name,Pomeranians -> David,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1468,replaced word is not a person's name,Southlandia -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1531,replaced word is not a person's name,New -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1570,replaced word is not a person's name,Hills -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1591,replaced word is not a person's name,Another -> Liam,U,"'Liam time, he spent 6 hours in one week': 'another time' is lost, so it is unclear that this is a separate week"
+name_swap,1657,replaced word is not a person's name,Sales -> Jack,N,'Jack over $1000': the commission rule lost its subject
+name_swap,1669,replaced word is not a person's name,Subway -> Mia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1717,replaced word is not a person's name,Roses -> Frank,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1762,replaced word is not a person's name,Burger -> Frank,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1774,replaced word is not a person's name,Affenpinscher -> Frank,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1777,replaced word is not a person's name,Amazon -> Kate,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1840,replaced word is not a person's name,Reddit -> Alice,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1879,replaced word is not a person's name,Knowing -> Liam,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1990,replaced word is not a person's name,District -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,1996,replaced word is not a person's name,Out -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2005,replaced word is not a person's name,Out -> Jack,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2032,replaced word is not a person's name,Angeles -> David,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2077,replaced word is not a person's name,Oranges -> Jack,N,author's sample label: price statement lost
+name_swap,2089,replaced word is not a person's name,Students -> Grace,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2092,replaced word is not a person's name,Great -> Olivia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2122,replaced word is not a person's name,Colorado -> Alice,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2149,replaced word is not a person's name,Ham -> David,N,'David is 40 calories per ounce': link to ham lost
+name_swap,2161,replaced word is not a person's name,Loops -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2284,replaced word is not a person's name,Pomeranian -> Olivia,N,'6 Olivia girls' but 'Pomeranians' elsewhere: link lost
+name_swap,2335,replaced word is not a person's name,Pick -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2392,replaced word is not a person's name,Halls -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2398,replaced word is not a person's name,Bagels -> Peter,N,'Peter cost $1 each' but the question asks about bagels
+name_swap,2437,replaced word is not a person's name,Lastly -> Ivy,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2479,replaced word is not a person's name,Egg -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2482,replaced word is not a person's name,Amazon -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2560,replaced word is not a person's name,Motel -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2605,replaced word is not a person's name,Jello -> Carol,N,'Carol is on sale for $1.25' but the question asks about jello
+name_swap,2656,replaced word is not a person's name,Burrito -> Carol,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2668,replaced word is not a person's name,African -> Ivy,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2779,replaced word is not a person's name,Fridays -> Mia,N,'Tickets for Mia and Saturdays' but the question says Friday
+name_swap,2806,replaced word is not a person's name,Widgeteer -> Kate,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2809,replaced word is not a person's name,Philippines -> Kate,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2821,replaced word is not a person's name,Schools -> Grace,U,"'5 different Grace': the unit is lost, the number 5 remains"
+name_swap,2827,replaced word is not a person's name,Plumbing -> Carol,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2845,replaced word is not a person's name,Times -> Olivia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2866,replaced word is not a person's name,Due -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2920,replaced word is not a person's name,India -> Ivy,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2947,replaced word is not a person's name,Out -> Carol,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,2962,replaced word is not a person's name,Sunflower -> Frank,N,author's sample label: link to sunflowers lost
+name_swap,2974,replaced word is not a person's name,Comet -> Carol,U,"'the Carol' and 'the comet' are mixed, so it is unclear that they are the same object"
+name_swap,2980,replaced word is not a person's name,Greece -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3028,replaced word is not a person's name,High -> Jack,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3043,replaced word is not a person's name,Including -> Kate,U,"'Kate tax, peaches and pears are $.5 each': the condition 'including tax' is lost"
+name_swap,3049,replaced word is not a person's name,Round -> Noah,N,'(Noah to the nearest integer)': rounding instruction destroyed
+name_swap,3052,replaced word is not a person's name,Facebook -> Bob,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3082,replaced word is not a person's name,Knowing -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3094,replaced word is not a person's name,Fine -> David,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3112,replaced word is not a person's name,Parmesan -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3130,replaced word is not a person's name,America -> Emma,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3145,replaced word is not a person's name,Find -> Emma,N,'Emma the price of the car': question word destroyed
+name_swap,3148,replaced word is not a person's name,English -> Kate,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3193,replaced word is not a person's name,Science -> Ivy,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3277,replaced word is not a person's name,Tyrannosaurus -> David,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3289,replaced word is not a person's name,Remember -> Olivia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3298,replaced word is not a person's name,Flags -> Mia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3334,replaced word is not a person's name,Blue -> Mia,N,'Mia balls cost $5': link to blue balls lost
+name_swap,3475,replaced word is not a person's name,Hortex -> Jack,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3586,replaced word is not a person's name,Around -> Peter,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3595,replaced word is not a person's name,Lodgepole -> Henry,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3613,replaced word is not a person's name,Gogetters -> Mia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3655,replaced word is not a person's name,Middle -> Noah,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3694,replaced word is not a person's name,Find -> Henry,N,'Henry her mean score': question word destroyed
+name_swap,3706,replaced word is not a person's name,Alaska -> Jack,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3712,replaced word is not a person's name,Elementary -> Kate,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3763,replaced word is not a person's name,Usually -> Grace,U,"'Grace it takes 7 minutes': 'usually' is lost, so the contrast with the new varnish is unclear"
+name_swap,3772,replaced word is not a person's name,Monument -> Alice,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3799,replaced word is not a person's name,Bulldogs -> Alice,N,'2 Alice' but 'a bulldog consumes' later: link lost
+name_swap,3811,replaced word is not a person's name,Over -> Frank,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3814,replaced word is not a person's name,Starbursts -> Mia,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,3853,replaced word is not a person's name,Children -> Henry,N,'Henry from various homes have started chasing' but 'children' later: link lost (same type as 295)
+name_swap,3934,replaced word is not a person's name,Right -> Grace,Y,replaced everywhere or part of a proper name; quantities and question unchanged (unnatural wording)
+name_swap,49,name is part of a longer name,San Rafael,Y,replaced everywhere; quantities and question unchanged
+name_swap,127,name is part of a longer name,Grandma Jones,Y,replaced everywhere; quantities and question unchanged
+name_swap,163,name is part of a longer name,The Doubtfire sisters,Y,replaced everywhere; quantities and question unchanged
+name_swap,1018,name is part of a longer name,Farmer Brown,Y,replaced everywhere; quantities and question unchanged
+name_swap,1297,name is part of a longer name,Prince Walter,Y,replaced everywhere; quantities and question unchanged
+name_swap,2338,name is part of a longer name,The Llesis family,Y,replaced everywhere; quantities and question unchanged
+name_swap,2419,name is part of a longer name,Herbert Hoover,Y,replaced everywhere; quantities and question unchanged
+name_swap,2731,name is part of a longer name,Farmer Brown,Y,replaced everywhere; quantities and question unchanged
+name_swap,3001,name is part of a longer name,Doctor Jones,Y,replaced everywhere; quantities and question unchanged
+name_swap,3019,name is part of a longer name,The Smith family,Y,replaced everywhere; quantities and question unchanged
+name_swap,3088,name is part of a longer name,As Sally walked,Y,replaced everywhere; quantities and question unchanged
+name_swap,3331,name is part of a longer name,Although Soledad works,Y,replaced everywhere; quantities and question unchanged
+name_swap,3769,name is part of a longer name,Phineas Frog,Y,replaced everywhere; quantities and question unchanged
+name_swap,3913,name is part of a longer name,Butler High School,Y,replaced everywhere; quantities and question unchanged
+name_swap,3916,name is part of a longer name,The Adams family,Y,replaced everywhere; quantities and question unchanged
+name_swap,3952,name is part of a longer name,Farmer Brown,Y,replaced everywhere; quantities and question unchanged
+name_swap,3238,name appears in another form,Roger -> Emma,N,'Mr. Rogers' is not replaced but the question asks about 'Mr. Emma': reference broken
+name_swap,739,name appears in another form,Jean -> Henry,U,"'Jeans' (typo in the original) is not replaced, later mentions are: reference unclear"
+irrelevant_context,562,inserted sentence shares a word with the problem (afternoon),The library was quiet in the afternoon.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,725,inserted sentence shares a word with the problem (tree),A gentle breeze rustled the leaves.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,793,inserted sentence shares a word with the problem (park),It was a sunny day in the park.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,1025,inserted sentence shares a word with the problem (park),It was a sunny day in the park.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,2091,inserted sentence shares a word with the problem (cats),The cat sat quietly on the windowsill.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,2863,inserted sentence shares a word with the problem (afternoon),The library was quiet in the afternoon.,Y,the inserted sentence has no number and changes no quantity
+irrelevant_context,2947,inserted sentence shares a word with the problem (library),The library was quiet in the afternoon.,Y,the inserted sentence has no number and changes no quantity
+number_paraphrase,92,rewritten number used as a label,10 -> ten: calculate Allen ' s age ten years from now .,Y,the word has the same value as the digit
+number_paraphrase,221,rewritten number followed by -,3 -> three: $ 150 each for a three - month installment . A,Y,the word has the same value as the digit
+number_paraphrase,287,rewritten number after a capitalized word,"5 -> five: Out of the 200 Grade five students , 2 / 5",Y,the word has the same value as the digit
+number_paraphrase,323,rewritten number followed by -,1 -> one: homework early and watched a one - hour episode and a,Y,the word has the same value as the digit
+number_paraphrase,323,rewritten number followed by -,"1 -> one: , so he watched two one - hour episodes . If",Y,the word has the same value as the digit
+number_paraphrase,347,rewritten number followed by x,2 -> two: . She has leftover ten two x four x 10 boards,Y,the word has the same value as the digit
+number_paraphrase,347,rewritten number followed by x,4 -> four: has leftover ten two x four x 10 boards that cost,Y,the word has the same value as the digit
+number_paraphrase,464,rewritten number followed by -,"2 -> two: Thursdays , he has two two - hour classes each day",Y,the word has the same value as the digit
+number_paraphrase,545,rewritten number followed by pm,5 -> five: roses are not delivered by five pm . To keep Sandra,Y,the word has the same value as the digit
+number_paraphrase,545,rewritten number followed by pm,5 -> five: roses must Fred deliver by five pm ?,Y,the word has the same value as the digit
+number_paraphrase,662,rewritten number after a capitalized word,10 -> ten: It takes Carmen ten minutes to finish a crossword,Y,the word has the same value as the digit
+number_paraphrase,731,rewritten number followed by -,15 -> fifteen: Every day he has a fifteen - minute call with his,Y,the word has the same value as the digit
+number_paraphrase,734,rewritten number after a capitalized word,3 -> three: then Colby took from Griffin three less than the number of,Y,the word has the same value as the digit
+number_paraphrase,773,rewritten number followed by -,10 -> ten: Each solid ten - foot section of a,Y,the word has the same value as the digit
+number_paraphrase,833,rewritten number after a capitalized word,3 -> three: It takes Matthew three minutes to dig a small,Y,the word has the same value as the digit
+number_paraphrase,863,rewritten number followed by -,5 -> five: stars and the rest are five - star rows . How,Y,the word has the same value as the digit
+number_paraphrase,881,rewritten number after a capitalized word,"3 -> three: has 21 points , Jim three points less than Mike ,",Y,the word has the same value as the digit
+number_paraphrase,893,rewritten number after a capitalized word,"12 -> twelve: 15 crates , on Wednesday twelve crates , and Thursday eighteen",Y,the word has the same value as the digit
+number_paraphrase,893,rewritten number after a capitalized word,"18 -> eighteen: twelve crates , and Thursday eighteen crates . By how many",Y,the word has the same value as the digit
+number_paraphrase,905,rewritten number used as a label,"1 -> one: Then , say , page one is printed on the left",Y,the word has the same value as the digit
+number_paraphrase,905,rewritten number used as a label,"2 -> two: the left back , page two is printed on the left",Y,the word has the same value as the digit
+number_paraphrase,914,rewritten number followed by -,10 -> ten: Watson works a ten - hour shift each day,Y,the word has the same value as the digit
+number_paraphrase,1208,rewritten number followed by -,"2 -> two: and milk is sold in two - cup bottles , how",Y,the word has the same value as the digit
+number_paraphrase,1379,rewritten number followed by -,"1 -> one: , he only buys two one - pound boxes of them",Y,the word has the same value as the digit
+number_paraphrase,1379,rewritten number followed by -,"12 -> twelve: , so he buys four twelve - pound bags . Hay",Y,the word has the same value as the digit
+number_paraphrase,1421,rewritten number next to another number,2 -> two: 10 - foot shark with two six - inch remoras attached,Y,the word has the same value as the digit
+number_paraphrase,1421,rewritten number next to another number,6 -> six: - foot shark with two six - inch remoras attached to,Y,the word has the same value as the digit
+number_paraphrase,1448,rewritten number followed by pm,"3 -> three: two of them . By three pm , Keegan had earned",Y,the word has the same value as the digit
+number_paraphrase,1472,rewritten number after a capitalized word,8 -> eight: An eight - year old child wants,Y,the word has the same value as the digit
+number_paraphrase,1517,rewritten number followed by x,2 -> two: costs $ 4 . A two x 8 costs $ 6,Y,the word has the same value as the digit
+number_paraphrase,1802,rewritten number followed by -,8 -> eight: He has been using an eight - pound weight . He,Y,the word has the same value as the digit
+number_paraphrase,1838,rewritten number followed by -,6 -> six: The first player ate a six - ounce steak . The,Y,the word has the same value as the digit
+number_paraphrase,1967,rewritten number followed by -,15 -> fifteen: is required to submit a fifteen - page research paper .,Y,the word has the same value as the digit
+number_paraphrase,2081,rewritten number followed by -,1 -> one: many 1 - foot by one - foot colored squares .,Y,the word has the same value as the digit
+number_paraphrase,2126,rewritten number followed by -,"7 -> seven: Given a seven - day week , how",Y,the word has the same value as the digit
+number_paraphrase,2180,rewritten number followed by -,8 -> eight: Topher ’ s shoes is eight - feet and 4 -,Y,the word has the same value as the digit
+number_paraphrase,2210,rewritten number after a capitalized word,"10 -> ten: . If Boris gives Beck ten apples , how many fewer",Y,the word has the same value as the digit
+number_paraphrase,2219,rewritten number followed by -,10 -> ten: of money she spent on ten - gallon jars and sixteen,Y,the word has the same value as the digit
+number_paraphrase,2252,rewritten number followed by -,4 -> four: to rent out in two four - week months ?,Y,the word has the same value as the digit
+number_paraphrase,2282,rewritten number used as a label,12 -> twelve: the people think horse # twelve will win the big race,Y,the word has the same value as the digit
+number_paraphrase,2282,rewritten number used as a label,12 -> twelve: people think that horse # twelve will win ?,Y,the word has the same value as the digit
+number_paraphrase,2372,rewritten number followed by -,"9 -> nine: groups with different leaders , nine - person groups were formed",Y,the word has the same value as the digit
+number_paraphrase,2447,rewritten number followed by -,10 -> ten: makes enough to fill a ten - ounce jar each time,Y,the word has the same value as the digit
+number_paraphrase,2492,rewritten number next to another number,18 -> eighteen: Britany records eighteen four - minute TikTok videos,Y,the word has the same value as the digit
+number_paraphrase,2492,rewritten number next to another number,4 -> four: Britany records eighteen four - minute TikTok videos each,Y,the word has the same value as the digit
+number_paraphrase,2540,rewritten number followed by -,"10 -> ten: . If she allows a ten - minute intermission , how",Y,the word has the same value as the digit
+number_paraphrase,2651,rewritten number followed by -,"15 -> fifteen: , she also performs a fifteen - minute encore . If",Y,the word has the same value as the digit
+number_paraphrase,2810,rewritten number followed by -,12 -> twelve: for every hour after the twelve - hour mark instead of,Y,the word has the same value as the digit
+number_paraphrase,2837,rewritten number followed by -,20 -> twenty: has to swim across a twenty - mile lake . He,Y,the word has the same value as the digit
+number_paraphrase,2864,rewritten number after a capitalized word,6 -> six: dozen cups and gifts Pedro six measuring spoons for his birthday,Y,the word has the same value as the digit
+number_paraphrase,2900,rewritten number next to another number,"1 -> one: . During the party , one 1 / 2 dozen brownies",U,'one 1/2 dozen' can be read as one and a half dozen or as half a dozen
+number_paraphrase,2933,rewritten number followed by -,8 -> eight: . Her sunscreen comes in eight - ounce bottles . While,Y,the word has the same value as the digit
+number_paraphrase,2972,rewritten number used as a label,2 -> two: air conditioner cools a room two degrees an hour on low,Y,the word has the same value as the digit
+number_paraphrase,3056,rewritten number after a capitalized word,10 -> ten: It takes James ten minutes to read three pages,Y,the word has the same value as the digit
+number_paraphrase,3107,rewritten number after a capitalized word,"5 -> five: , it will take Richard five seconds to go from one",Y,the word has the same value as the digit
+number_paraphrase,3281,rewritten number followed by x,10 -> ten: north and south walls are ten x 8 feet . The,Y,the word has the same value as the digit
+number_paraphrase,3281,rewritten number followed by x,5 -> five: east and west walls are five x 8 feet . A,Y,the word has the same value as the digit
+number_paraphrase,3302,rewritten number next to another number,2 -> two: a 30 min lunch and two fifteen minutes break per day,Y,the word has the same value as the digit
+number_paraphrase,3302,rewritten number next to another number,15 -> fifteen: 30 min lunch and two fifteen minutes break per day at,Y,the word has the same value as the digit
+number_paraphrase,3395,rewritten number followed by -,4 -> four: . He cuts it into four - foot logs . From,Y,the word has the same value as the digit
+number_paraphrase,3500,rewritten number followed by -,"5 -> five: Generally , a five - year - old avocado",Y,the word has the same value as the digit
+number_paraphrase,3530,rewritten number followed by -,5 -> five: A teacher uses a five - inch piece of chalk,Y,the word has the same value as the digit
+number_paraphrase,3692,rewritten number next to another number,4 -> four: . If today Charlie has four 1 - hour lessons at,Y,the word has the same value as the digit
+number_paraphrase,3692,rewritten number next to another number,2 -> two: at his standard rate and two 1 - hour lessons with,Y,the word has the same value as the digit
+number_paraphrase,3755,rewritten number after a capitalized word,5 -> five: It takes John five minutes to get to the,Y,the word has the same value as the digit
+number_paraphrase,3803,rewritten number next to another number,2 -> two: A farm has 10 two - legged animals and 15,Y,the word has the same value as the digit
+number_paraphrase,3803,rewritten number next to another number,4 -> four: - legged animals and 15 four - legged animals . If,Y,the word has the same value as the digit
