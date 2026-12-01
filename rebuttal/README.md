@@ -1,7 +1,7 @@
 # Files added for the author response
 
 Everything here was produced for the author response. Nothing in the original folders was changed.
-Run the commands from the repository root, with these files in the folder `rebuttal/`.
+Run the commands from inside the folder `rebuttal/`.
 
 ## Model outputs (one JSON line per API call)
 
